@@ -10,7 +10,6 @@
 - [訓練跟推理，我用葉問來分](posts/2026-12-24-training-vs-inference.md)（主推版，約 700 字）
 - [候補版本三版](posts/2026-12-24-candidates.md)（短貼文版／完整版／加長版含名詞表）
 - [《功夫》版](posts/2026-12-24-kungfu-version.md)（周星馳台詞，30～50 歲通殺）
-- [《甄嬛傳》版](posts/2026-12-24-zhenhuan-version.md)（宮鬥／權謀劇受眾）
 - [台詞對照表](posts/2026-12-24-lines-cheatsheet.md)（哪句台詞講哪個概念）
 - [微調，100 字（三版）](posts/2026-12-24-finetune-100.md)
 
